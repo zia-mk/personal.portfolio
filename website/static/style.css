@@ -49,6 +49,7 @@ body{
     gap: 8vh;  
     margin: 8vh;
     scroll-margin-top: 15vh;
+    flex-wrap: wrap;
 }
 
 #aboutmetext{
