@@ -1,0 +1,137 @@
+{% extends "base.html" %} 
+
+{% block title %}Zia Kuruvilla{% endblock %}
+
+{% block content %}
+
+<header id="header">
+    <nav class="navbar">
+        <a href="#aboutme">About me</a>
+        <a href="#experience">Experiences</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+    <section id="intro">
+        <h1 style="font-size: 7vw; font-weight: bold;">zia kuruvilla</h1>
+        <p style="font-size: 1.5vw;">electrical engineering student @ uwaterloo</p>
+        <a href="/static/resume_website.copy.pdf" target="_blank" class="resume-btn">View Resume</a>
+    </section>
+
+    <section id="aboutme">
+     <div id="aboutmetext">
+        <h2 style="font-size: 4vw;">About Me</h2>
+        <p style="font-size: 1.4vw;">
+            Hi there! I am an Electrical Engineering student at the University of Waterloo interested
+            in circuit design, digital systems, and hardware-software integration. 
+        </p>
+        <p style="font-size: 1.4vw; margin-top: 1 vw;">
+            I am driven by curiosity, innovation, and lifelong learning to design 
+            systems that are efficient, reliable, and meaningful to the real world. 
+        </p>
+     </div>
+     <div id="aboutmepic">
+      <img src="{{ url_for('static', filename='IMG_0448.JPG') }}" alt="My picture" class="mepic">
+    </div>
+    </section>
+
+    <section id="experience">
+        <div class="swiper mySwiper">
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div id="exppics">
+                        <img src="{{ url_for('static', filename='ovh_logo2.png') }}" alt="ovhpicture" class="pics">
+                    </div>
+                    <p style="font-size: 1.3vw;">Oak Valley Health | IT Project Student Co-op</p>
+                    <p style="font-weight: normal; font-size: 1.2vw;">Supported 600+ users during Meditech deployment through technical troubleshooting and coordination, improving system access and ensuring on-time delivery.</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div id="exppics">
+                        <img src="{{ url_for('static', filename='bird_logo1.webp') }}" alt="birdpicture" class="pics">
+                    </div>
+                    <p style="font-size: 1.3vw;">Bird Construction | Estimating Student Co-op</p>
+                    <p style="font-weight: normal; font-size: 1.2vw;">Analyzed projects valued up to $40M using estimating tools, extracting quantities from blueprints and electrical plans and collaborating with teams to support accurate bids and project awards.</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div id="exppics">
+                        <img src="{{ url_for('static', filename='IMG_1249.jpg') }}" alt="doorbell" class="pics">
+                        </div>
+                    <p style="font-size: 1.3vw;">Doorbell for Deaf</p>
+                    <p style="font-weight: normal; font-size: 1.2vw;">Designed and programmed a doorbell system for deaf users featuring visual alerts and an auto-off timer using STM32 microcontrollers and NRF24L01+ modules in C++.</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div class="publication">
+                        <a href="https://static1.squarespace.com/static/5a63b41dd74cff19f40ee749/t/6384f6d6098cb316c0762e49/1669658327420/Zia+Kuruvilla+Formatted+CSFJ+Paper.pdf" target="_blank">
+                            <div class="img-container">
+                                <img src="{{ url_for('static', filename='publication.png') }}" alt="Publication" class="publication-img">
+                                    <div class="hover-text">Click here to view publication!</div>
+                            </div>
+                        </a>
+                        </div>
+                    <p style="font-size: 1.3vw;">Yummy Purification</p>
+                    <p style="font-weight: normal; font-size: 1.2vw;">Engineered a novel water purification experiment using fruit and vegetable bioadsorbents, evaluating their efficacy in reducing heavy metal contaminants through systematic analysis.</p>
+                    <p style="font-weight: normal; font-size: 1.2vw;"><u>Click the image!</u></p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div id="exppics">
+                        <img src="{{ url_for('static', filename='IMG_1998.jpg') }}" alt="lab" class="pics">
+                    </div>
+                    <p style="font-size: 1.3vw;">Coursework</p>
+                    <ul style="font-size: 1.2vw;" class="nobullets">
+                        <li>- Digital Circuits and Systems + FPGA Labs</li>
+                        <li>- Linear Circuits</li>
+                        <li>- Fundamentals of Programming</li>
+                        <li>- Electricity and Magnetism</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="content">
+                    <div id="exppics">
+                        <img src="{{ url_for('static', filename='code.jpg') }}" alt="code" class="pics">
+                    </div>
+                    <p style="font-size: 1.3vw;">Technical Skills</p>
+                    <ul style="font-size: 1.2vw;"class="nobullets">
+                        <li><u>Languages:</u> C++, Python, HTML, CSS, JavaScript, VHDL</li>
+                        <li><u>Tools:</u> Flask, Quartus Prime, STM32CubeIDE, MS Office</li>
+                        <li><u>Hardware:</u> FPGA Boards, STM32 microcontrollers, NRF24L01+ modules, op amps, capacitors</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="font-size:3vw;">Contact</h2>
+        <div style="margin-top: 0.5vw;" class="contacticons">
+            <a href="mailto:zia.maria.k@gmail.com" class="emailbtn">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/zia-kuruvilla-b27333249/" class="linkedinbtn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+        </div>
+        <p style="margin-top: 1.5vw;">https://www.bird.ca/ | https://www.oakvalleyhealth.ca/</p>
+    </section>
+</div>
+
+{% endblock %}
