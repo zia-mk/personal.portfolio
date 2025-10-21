@@ -2,7 +2,7 @@
 <html>
     <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=devide-width, initial-scale=1" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
 
     <link 
@@ -49,21 +49,35 @@
 
     <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
 
-    <script>
-      var swiper = new Swiper(".mySwiper", {
-      slidesPerView: 2, 
-      slidesPerGroup:2,  
-      spaceBetween: 30,   
-      pagination: {
-      el: ".swiper-pagination",
-      clickable: true,
-        },
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
-      });
-    </script>
+   <script>
+  var swiper = new Swiper(".mySwiper", {
+  slidesPerView: 2,      // default for large desktop screens
+  slidesPerGroup: 2,
+  spaceBetween: 30,
+  loop: true,
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true,
+  },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
+  breakpoints: {
+    768: {
+      slidesPerView: 2,
+      slidesPerGroup: 2,
+      spaceBetween: 20,
+    },
+
+    0: {       
+      slidesPerView: 1,
+      slidesPerGroup: 1,
+      spaceBetween: 10,
+    }
+  }
+});
+</script>
 
     </body>
 </html>
